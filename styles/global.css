@@ -5,6 +5,7 @@
 }
 
 * {
+  /* Reseta margin padding e deixa fora padrão 16px(incluindo h1...h6) */
   margin: 0;
   padding: 0;
   font: inherit;
@@ -35,8 +36,19 @@
   --fs-lg: 1.25rem;
   --fs-xl: 1.5rem;
   --fs-2xl: 2.5rem;
-}
 
+  /* ========  Espaçamentos e dimensões ======== */
+
+  /* PADDING EIXO Y */
+  --py-base: 1rem;
+  --py-lg: 1.5rem; 
+  --py-xl: 3rem; 
+
+
+  /* PADDING EIXO X */
+  --px-lg: 1.5rem; 
+}
+/* Reseta fonte, cor de texto e largura da linha do navegador */
 html {
   font-family: var(--ff-sans);
   font-weight: var(--fw-base);
@@ -49,11 +61,13 @@ body {
   background-color: var(--bg-color);
 }
 
+
+/* Define como padrão para h1, h2 e h3: */
 h1, h2, h3 {
-  line-height: 1.2;
-  color: var(--text-color-primary);
-  font-weight: var(--fw-bold);
-  letter-spacing: -0.04em;
+  line-height: 1.2; /* Tamanho da linha */
+  color: var(--text-color-primary); 
+  font-weight: var(--fw-bold); /* Peso da fonte(grossura) */
+  letter-spacing: -0.04em; /* Espaçamento entre letras */
 }
 
 h2 {
@@ -66,7 +80,7 @@ h3 {
 
 a {
   text-decoration: none;
-  color: inherit;
+  color: inherit; /* Herda a cor do elemento pai */
 }
 /* Cria uma regra para as ul's serem reconhecidas como listas e remover marcadores padrão */
 ul[role="list"] {
@@ -79,5 +93,11 @@ ul[role="list"] {
     --fs-lg: 2rem;
     --fs-xl: 3rem;
     --fs-2xl: 4rem;
+
+    --py-base: 1.5rem;
+    --py-lg: 2.5rem;
+    --py-xl: 5rem;
+ 
+    --px-lg: 2rem;
   }
 }
