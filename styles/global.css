@@ -82,6 +82,15 @@ a {
   text-decoration: none;
   color: inherit; /* Herda a cor do elemento pai */
 }
+
+a:hover {
+  background: linear-gradient(90deg, var(--brand-color-secondary)0% var(--brand-color-primary)100%);
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 /* Cria uma regra para as ul's serem reconhecidas como listas e remover marcadores padrão */
 ul[role="list"] {
   list-style: none;
