@@ -74,8 +74,8 @@
 @media (width >= 80em) {
 
   .btn-sm {
-   padding: .75rem 1.5rem;
-  font-size: var(--fs-base);
+    padding: .75rem 1.5rem;
+    font-size: var(--fs-base);
   } 
   
 

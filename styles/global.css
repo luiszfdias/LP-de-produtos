@@ -68,8 +68,8 @@ h1, h2, h3 {
   color: var(--text-color-primary); 
   font-weight: var(--fw-bold); /* Peso da fonte(grossura) */
   letter-spacing: -0.04em; /* Espaçamento entre letras */
+  font-size:  var(--fs-2xl) ;
 }
-
 h2 {
   font-size: var(--fs-xl);
 }
