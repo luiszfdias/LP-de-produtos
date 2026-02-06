@@ -1,3 +1,4 @@
+/* PADDING EIXO Y */
 .py-base {
   padding-block: var(--py-base);
 }
@@ -9,7 +10,7 @@
 .py-xl {
   padding-block: var(--py-xl);
 }
-
+/* PADDING EIXO X */
 .px-lg {
   padding-inline: var(--px-lg);
 }
@@ -20,6 +21,7 @@
   gap: 1rem;
 }
 
+/* CONTAINER PADRÃO */
 .container {
   --max-width: 375px;
   /* Define a largura máxima do container e adiciona espaçamento horizontal de 1.5rem left e right */
@@ -30,18 +32,31 @@
   display: none;
 }
 
+/* FLEXBOX */
 .flex {
   display: flex;
 }
 
-.gap-1 {
-  gap: 1rem;
-}
-
+/* GRID */
 .grid {
   display: grid;
 }
 
+.items-center {
+  align-items: center;
+}
+
+/* GAP's */
+.gap-1 {
+  gap: 1rem;
+}
+
+.gap-1\.5  {
+  gap: 1.5rem;
+}
+
+
+/* RESPONSIVIDADE PARA TELAS MAIORES */
 @media (width >= 80em) {
   .container {
     --max-width: 80rem;
