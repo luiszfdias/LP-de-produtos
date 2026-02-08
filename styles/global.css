@@ -96,6 +96,12 @@ ul[role="list"] {
   list-style: none;
 }
 
+/* Resete de imagem */
+img {
+  max-width: 100%;
+  display: inline-block;
+}
+
 /* Responsividade para telas maiores */
 @media (width >= 80em) {
   :root {
