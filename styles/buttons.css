@@ -2,14 +2,13 @@
   --btn-bg-color: var(--text-color-primary);
   --btn-color: var(--bg-color);
 
-
   display: flex;
   align-items: center;
   justify-content: center;
   width: fit-content;
 
   border: 0;
-  border-radius:  0.5rem;
+  border-radius: 0.5rem;
   font: var(--fw-md) var(--fs-base)/1.5rem var(--ff-sans);
 
   cursor: pointer;
@@ -17,12 +16,14 @@
   /* BTN PRIMARY */
   background: var(--btn-bg-color);
   color: var(--btn-color);
-
-
 }
 
 .btn:hover {
-  --btn-bg-color: linear-gradient(90deg, var(--brand-color-secondary) 0%, var(--brand-color-primary) 100%);
+  --btn-bg-color: linear-gradient(
+    90deg,
+    var(--brand-color-secondary) 0%,
+    var(--brand-color-primary) 100%
+  );
   --btn-color: var(--surface-color);
 
   -webkit-background-clip: initial;
@@ -31,12 +32,12 @@
 }
 
 .btn-sm {
-  padding: .5rem 1rem;
+  padding: 0.5rem 1rem;
   font-size: var(--fs-sm);
 }
 
 .btn-md {
-  padding: .75rem 1.5rem;
+  padding: 0.75rem 1.5rem;
   font-size: var(--fs-base);
 }
 
@@ -48,13 +49,12 @@
 .btn[aria-label] {
   position: relative;
 
-  &::before{
-    content:'';
+  &::before {
+    content: "";
     position: absolute;
     border-radius: inherit;
-    inset: 1.5px;
+    inset: 1px;
     background-color: var(--bg-color);
-    
   }
 
   /* Cria um elemento dentro de btn */
@@ -72,12 +72,10 @@
 }
 
 @media (width >= 80em) {
-
   .btn-sm {
-    padding: .75rem 1.5rem;
+    padding: 0.75rem 1.5rem;
     font-size: var(--fs-base);
-  } 
-  
+  }
 
   .btn-md {
     padding: 1rem 2rem;
