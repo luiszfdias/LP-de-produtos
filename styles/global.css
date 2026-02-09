@@ -56,6 +56,8 @@ html {
   color: var(--text-color-primary);
 
   overflow-x: hidden; /* Evita barra de rolagem horizontal */
+
+  scroll-behavior: smooth; /* Suaviza a rolagem para âncoras */
 }
 
 body {
