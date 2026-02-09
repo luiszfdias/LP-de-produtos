@@ -26,6 +26,7 @@
   --max-width: 375px;
   /* Define a largura máxima do container e adiciona espaçamento horizontal de 1.5rem left e right */
   width: min(var(--max-width), 100% - var(--px-lg) * 2);
+  margin-inline: auto;
 }
 
 .desktop-only {
@@ -51,10 +52,9 @@
   gap: 1rem;
 }
 
-.gap-1\.5  {
+.gap-1\.5 {
   gap: 1.5rem;
 }
-
 
 /* RESPONSIVIDADE PARA TELAS MAIORES */
 @media (width >= 80em) {

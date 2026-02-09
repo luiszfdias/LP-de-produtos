@@ -60,7 +60,8 @@
     padding: 2px;
 
     & .card {
-      padding-top: 0.25rem;
+      padding: 3rem;
+      justify-content: center;
 
       & > span {
         position: absolute;

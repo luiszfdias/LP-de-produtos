@@ -9,7 +9,7 @@
   <body>
     <!-- === HEADER === -->
     <header>
-      <div class="container py-base">
+      <div class="container py-base px-lg">
         <nav class="flex items-center gap-1.5">
           <a href="#">
             <img src="./assets/logo.svg" alt="Logo zingen" />
@@ -42,7 +42,7 @@
           aria-label="Veja os planos e preços"
           class="btn btn-md"
         ></a>
-        <a href="#download" aria-label="Baixe o app" class="btn btn-md"></a>
+        <a href="#download" class="btn btn-md">Baixe o app</a>
       </div>
     </section>
     <!-- === FIM HERO === -->
@@ -54,7 +54,7 @@
     </section>
     <!-- === INICIO ABOUT === -->
     <section id="about">
-      <div class="container even-columns items-center py-lg">
+      <div class="container even-columns items-center py-lg px-lg">
         <div>
           <header>
             <strong>Conheça o app</strong>
@@ -80,7 +80,7 @@
     <!-- === FIM ABOUT === -->
     <!-- === INICIO FEATURES === -->
     <section id="features">
-      <div class="cards container grid gap-1.5 py-xl px-lg">
+      <div class="cards container items-center grid gap-1.5 py-xl px-lg">
         <!-- CARD 1 -->
         <div class="card py-lg px-lg">
           <!-- INÍCIO CARD MAGIC WAND -->
@@ -156,13 +156,13 @@
     </section>
     <!-- === FIM FEATURES === -->
     <!-- === INÍCIO PRICING === -->
-    <section class="pricing">
-      <div class="container items-center py-xl">
+    <section id="pricing">
+      <div class="container items-center py-xl px-lg">
         <header>
           <strong>Planos e preços</strong>
           <h2>Assine e tenha acesso ilimitado a todas as funcionalidades</h2>
         </header>
-        <div class="cards even-columns items-center">
+        <div class="cards even-columns">
           <!-- === Plano Gratuito === -->
           <div class="card py-lg px-lg">
             <h3>Plano básico</h3>
@@ -181,19 +181,26 @@
             </ul>
           </div>
           <!-- === Plano Premium === -->
-          <div class="card py-lg px-lg">
-            <span>1 mês grátis</span>
-            <h3>Plano premium</h3>
-            <p>Ideal para quem já cansou de passar vergonha no karaokê</p>
-            <zin-pricing> R$ 24,90 <small>/mês</small> </zin-pricing>
-            <a href="#" class="btn btn-md">Expetimente de graça</a>
-            <div class="separator"></div>
-            <ul role="list" class="grid gap-1">
-              <li>Sem interrupções de anúncios</li>
-              <li>Cante quantas músicas quiser</li>
-              <li>Cante todas as músicas da biblioteca</li>
-            </ul>
+          <div class="premium">
+            <div class="card py-lg px-lg">
+              <span>1 mês grátis</span>
+              <h3>Plano premium</h3>
+              <p>Ideal para quem já cansou de passar vergonha no karaokê</p>
+
+              <zin-pricing> R$ 24,90 <small>/mês</small> </zin-pricing>
+
+              <a href="#" class="btn btn-md">Expetimente de graça</a>
+
+              <div class="separator"></div>
+
+              <ul role="list" class="grid gap-1">
+                <li>Sem interrupções de anúncios</li>
+                <li>Cante quantas músicas quiser</li>
+                <li>Cante todas as músicas da biblioteca</li>
+              </ul>
+            </div>
           </div>
+
           <!-- === Plano Família === -->
           <div class="card py-lg px-lg">
             <h3>Plano família</h3>
@@ -204,7 +211,9 @@
               class="btn btn-md"
               aria-label="Assinar agora"
             ></a>
+
             <div class="separator"></div>
+
             <ul role="list" class="grid gap-1">
               <li>Sem interrupções de anúncios</li>
               <li>Cante quantas músicas quiser</li>
@@ -217,7 +226,7 @@
     <!-- === FIM PRICING === -->
     <!-- === INÍCIO DOWNLOAD === -->
     <section id="download">
-      <div class="container py-lg">
+      <div class="container px-lg py-lg">
         <div class="card px-lg items-center even-columns">
           <div>
             <header>
@@ -229,22 +238,22 @@
               comunidade musical mais envolvente. Baixe o Zingen agora e
               transforme suas performances em experiências inesquecíveis!
             </p>
-          </div>
 
-          <div class="buttons flex gap-1">
-            <a href="#">
-              <img
-                src="./assets/btn-appstore.svg"
-                alt="Botão para baixar pela App Store"
-              />
-            </a>
+            <div class="buttons flex gap-1">
+              <a href="#">
+                <img
+                  src="./assets/btn-appstore.svg"
+                  alt="Botão para baixar pela App Store"
+                />
+              </a>
 
-            <a href="#">
-              <img
-                src="./assets/btn-playstore.svg"
-                alt="Botão para baixar pela Play Store (celulares android)"
-              />
-            </a>
+              <a href="#">
+                <img
+                  src="./assets/btn-playstore.svg"
+                  alt="Botão para baixar pela Play Store (celulares android)"
+                />
+              </a>
+            </div>
           </div>
           <img
             src="assets/images/rapaz-ouvindo-musica-com-fones-de-ouvido-e-cantando-no-aplicativo-de-karaoke-removebg 1.png"
@@ -255,8 +264,8 @@
     </section>
 
     <footer>
-      <div class="container py-lg grid">
-        <section class="grid top">
+      <div class="container grid">
+        <section class="grid px-lg top">
           <img src="./assets/logo.svg" alt="" />
 
           <nav class="even-columns">
@@ -297,13 +306,14 @@
           </nav>
         </section>
 
-        <section class="bottom flex gap-1.5">
+        <section class="bottom flex gap-1.5 px-lg">
           <div class="flex gap-1.5">
             <a href="#" class="social" aria-label="tiktok"></a>
             <a href="#" class="social" aria-label="instagram"></a>
-            <a href="#" class="social" aria-label="Twitter"></a>
-            <a href="#" class="social" aria-label="Discord"></a>
+            <a href="#" class="social" aria-label="twitter"></a>
+            <a href="#" class="social" aria-label="discord"></a>
           </div>
+          <span class="copy">© 2024 Zingen. Todos os direitos reservados.</span>
         </section>
       </div>
     </footer>
